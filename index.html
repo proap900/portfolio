@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aayush Pandey Portfolio</title>
+    <!-- External CSS Libraries -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">Aayush Pandey</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <button id="theme-toggle" title="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button id="menu-toggle" title="Toggle Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Landing / Home Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-content" data-aos="fade-up">
+        <h1>Welcome to My Portfolio</h1>
+        <p>I'm Aayush Pandey, a passionate software developer.</p>
+        <a href="#projects" class="btn">Explore My Work</a>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" data-aos="fade-up" class="about-section">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <img src="/images/profile.png" alt="Aayush Pandey" />
+        <p>
+          Hello! I am <strong>Aayush Pandey</strong>, a computer science student
+          with a strong passion for web development, machine learning, and
+          cybersecurity. I enjoy building user-friendly and efficient
+          applications that solve real-world problems. When I'm not coding, I
+          love exploring new technologies, playing chess, and reading about
+          space exploration.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" data-aos="fade-up" class="skills-section">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>
+          <i class="fas fa-code"></i> Programming: Python, JavaScript, Java, C++
+        </li>
+        <li>
+          <i class="fas fa-laptop-code"></i> Web Development: HTML, CSS, React,
+          Node.js
+        </li>
+        <li><i class="fas fa-database"></i> Databases: MySQL, MongoDB</li>
+        <li><i class="fas fa-cogs"></i> Tools: Git, Docker, Linux</li>
+      </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" data-aos="fade-up" class="projects-section">
+      <h2>Projects</h2>
+      <div class="project-cards">
+        <!-- Project 1 -->
+        <div class="project-card" data-aos="zoom-in">
+          <img src="/images/portifoliopic.png" alt="Project 1" />
+          <h3>Personal Portfolio Website</h3>
+          <p>
+            A modern, responsive portfolio website built using HTML, CSS, and
+            JavaScript to showcase projects and skills.
+          </p>
+          <a href="#" class="btn">View Project</a>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
+          <img src="/images/weather.png" alt="Project 2" />
+          <h3>Weather App</h3>
+          <p>
+            A web application that provides real-time weather information for
+            any city. Built with React and OpenWeather API.
+          </p>
+          <a href="#" class="btn">View Project</a>
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
+          <img src="/images/blog.png" alt="Project 3" />
+          <h3>Blog Platform</h3>
+          <p>
+            A full-stack blog platform with user authentication, CRUD features
+            for posts, and a modern UI. Developed with Node.js and MongoDB.
+          </p>
+          <a href="#" class="btn">View Project</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" data-aos="fade-up" class="contact-section">
+      <h2>Contact Me</h2>
+      <form action="#" class="contact-form">
+        <input type="text" placeholder="Name" required />
+        <input type="email" placeholder="Email" required />
+        <input type="text" placeholder="Subject" required />
+        <textarea placeholder="Message" rows="5" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2025 Aayush Pandey. All rights reserved.</p>
+    </footer>
+
+    <!-- External JS Libraries -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
